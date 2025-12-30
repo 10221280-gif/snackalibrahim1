@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>ساندوش الابراهيم</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #fff8f0; color: #333; text-align: center; line-height: 1.5; }
+
+    header {
+      background: linear-gradient(90deg, #c70000, #ff0000);
+      color: white;
+      padding: 15px 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+    }
+    header h1 { font-size: 2.2em; }
+    header img { width: 50px; height: 50px; border-radius: 10px; }
+
+    nav { margin: 15px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    nav button { background: white; color: #c70000; border: none; padding: 10px 20px; font-weight: bold; border-radius: 30px; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    nav button:hover, nav button.active { background: #c70000; color: white; transform: scale(1.05); }
+
+    .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; padding: 30px; justify-items: center; }
+    .menu.hidden { display: none; }
+
+    .dish { background: white; width: 100%; max-width: 250px; padding: 15px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; }
+    .dish:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+
+    .menu h2 { width: 100%; grid-column: 1 / -1; margin-bottom: 20px; font-size: 1.5em; color: #c70000; }
+
+    footer { background: #c70000; color: white; padding: 15px 0; margin-top: 20px; font-weight: bold; }
+
+    #welcome {
+      background: white; padding: 40px 20px; margin: 20px auto; border-radius: 15px; max-width: 800px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center; opacity: 0; transform: translateY(30px); transition: opacity 1.5s ease, transform 1.5s ease;
+    }
+    #welcome img { width: 120px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); margin-top: 15px; }
+
+    @media (max-width: 500px) {
+      nav button { padding: 8px 12px; font-size: 0.9em; }
+      #welcome img { width: 90px; }
+      header img { width: 40px; height: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="C:\Users\pc.cc\OneDrive\Desktop\sandesh ibrahim\WhatsApp Image 2025-12-29 at 3.46.52 PM.jpeg" alt="لوغو ساندوش الابراهيم">
+  <h1>ساندوش الابراهيم</h1>
+</header>
+
+<nav>
+  <button onclick="showSection('sandwich')">السندوش</button>
+  <button onclick="showSection('snack')">السناك</button>
+  <button onclick="showSection('burger')">البرغر</button>
+  <button onclick="showSection('offers')">العروضات</button>
+  <button onclick="showSection('shawarma')">الشورما</button>
+  <button onclick="showSection('drinks')">المشروبات</button>
+  <button onclick="showSection('potato')">البطاطا</button>
+  <button onclick="showSection('extras')">الإضافات</button>
+</nav>
+
+<!-- الأقسام -->
+<section id="sandwich" class="menu hidden">
+  <h2>🥙 السندوش</h2>
+  <div class="dish">نقانق – 270000</div>
+  <div class="dish">سجق – 270000</div>
+  <div class="dish">طاوق – 250000</div>
+  <div class="dish">بطاطا – 120000</div>
+  <div class="dish">كرسبي – 250000</div>
+  <div class="dish">فهيتا – 350000</div>
+  <div class="dish">زنغر – 300000</div>
+  <div class="dish">تشيز طاوق – 350000</div>
+</section>
+
+<section id="snack" class="menu hidden">
+  <h2>🍽️ السناك</h2>
+  <div class="dish">صحن كريزي كسبي – 300000</div>
+  <div class="dish">بروستد – 1000000</div>
+  <div class="dish">كرسبي – 540000</div>
+  <div class="dish">شورما – 540000</div>
+  <div class="dish">فهيتا – 350000</div>
+  <div class="dish">كبة مشويه دزدينه – 1000000</div>
+  <div class="dish">كبه مقليه دزدينة – 600000</div>
+  <div class="dish">صحن ورق عنب – 300000</div>
+  <div class="dish">نص كيلو ورق عنب – 600000</div>
+  <div class="dish">٦ قطع موزريلا ستكس – 300000</div>
+  <div class="dish">نص فروج بروستد – 550000</div>
+  <div class="dish">فروج فحم – 900000</div>
+</section>
+
+<section id="burger" class="menu hidden">
+  <h2>🍔 البرغر</h2>
+  <div class="dish">غولد برغر – 400000</div>
+  <div class="dish">برغر لحم – 300000</div>
+  <div class="dish">برغر دجاج – 250000</div>
+  <div class="dish">برغر سكلوب – 400000</div>
+  <div class="dish">تشيز برغر – 360000</div>
+  <div class="dish">دبل برغر – 400000</div>
+  <div class="dish">براهيم برغر – 400000</div>
+</section>
+
+<section id="offers" class="menu hidden">
+  <h2>🔥 العروضات</h2>
+  <div class="dish">عرض العيلة – 2000000</div>
+  <div class="dish">عرض فهيتا تركيه – 700000</div>
+  <div class="dish">عرض ١٠ كرسبي ١٠ بروستد – 2000000</div>
+  <div class="dish">عرض ٥ كرسبي ٥ بروستد وجبة عربي مقطع – 1500000</div>
+</section>
+
+<section id="shawarma" class="menu hidden">
+  <h2>🌯 الشورما</h2>
+  <div class="dish">شورما دجاج كبير – 200000</div>
+  <div class="dish">شورما دجاج صغير – 150000</div>
+  <div class="dish">شورما لحم كبير – 300000</div>
+  <div class="dish">شورما لحم صغير – 180000</div>
+  <div class="dish">شورما تركية دجاج – 400000</div>
+  <div class="dish">شورما تركية لحمة – 450000</div>
+</section>
+
+<section id="drinks" class="menu hidden">
+  <h2>🥤 المشروبات</h2>
+  <div class="dish">بيبسي صغير – 60000</div>
+  <div class="dish">بيبسي تنك – 70000</div>
+  <div class="dish">بيبسي زجاج – 30000</div>
+  <div class="dish">بيبسي لتر وربع – 130000</div>
+  <div class="dish">Zeecola تنك – 50000</div>
+  <div class="dish">Zee cola لتر – 100000</div>
+  <div class="dish">ماء صغير – 30000</div>
+  <div class="dish">ماء كبير – 40000</div>
+</section>
+
+<section id="potato" class="menu hidden">
+  <h2>🍟 البطاطا</h2>
+  <div class="dish">علبة صغيرة – 100000</div>
+  <div class="dish">علبة وسط – 200000</div>
+  <div class="dish">علبة كبيرة – 300000</div>
+</section>
+
+<section id="extras" class="menu hidden">
+  <h2>✨ الإضافات</h2>
+  <div class="dish">علبة صوص صغيرة – 50000</div>
+  <div class="dish">علبة صوص كبيرة – 100000</div>
+</section>
+
+<!-- قسم الترحيب -->
+<section id="welcome">
+  <h2 style="margin-bottom:10px;">سناك الابراهيم يرحب بكم</h2>
+  <p style="font-size:1.1em; margin-bottom:20px;">نعمل لطلبية طلباتكم جميع أيام الأسبوع</p>
+  <img src="C:\Users\pc.cc\OneDrive\Desktop\sandesh ibrahim\WhatsApp Image 2025-12-29 at 3.46.52 PM.jpeg" alt="لوغو سناك الابراهيم">
+</section>
+
+<footer>
+  © 2025 سناك الابراهيم
+</footer>
+
+<script>
+  function showSection(sectionId) {
+    let sections = document.querySelectorAll('.menu');
+    sections.forEach(sec => sec.classList.add('hidden'));
+    document.getElementById(sectionId).classList.remove('hidden');
+
+    document.querySelectorAll('nav button').forEach(btn => btn.classList.remove('active'));
+    event.currentTarget.classList.add('active');
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    const welcome = document.getElementById('welcome');
+    setTimeout(() => {
+      welcome.style.opacity = '1';
+      welcome.style.transform = 'translateY(0)';
+    }, 500);
+  });
+</script>
+
+</body>
+</html>
